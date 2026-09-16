@@ -632,6 +632,11 @@ highlight netrwClassify		ctermfg=29
 highlight netrwTreeBar		ctermfg=29
 highlight netrwLink			ctermfg=29
 "}}}
+
+"""
+"" utils
+"""
+let g:fuzzymenu_search_sym = "󱎸" 
 "}}}
 
 """"""""""""
