@@ -797,7 +797,6 @@ call util#map#n('w<cr>', ':call util#window#expand()<cr>', '')
 call util#map#ni('<c-w><cr>', ':call util#window#expand()<cr>', '')
 
 " open/close tab
-call util#map#n('o', ':tabnew ', 'nosilent')
 call util#map#ni('<c-o>', ':tabnew ', 'nosilent')
 call util#map#ni('<c-c>', ':q<cr>', '')
 "}}}
