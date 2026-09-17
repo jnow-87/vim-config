@@ -308,9 +308,9 @@ highlight	SpellLocal		ctermfg=7 ctermbg=57
 highlight	Visual			ctermfg=7 ctermbg=237
 highlight	Directory		ctermfg=26
 highlight	DiffAdd			ctermbg=28 ctermfg=None
-highlight	DiffChange		ctermbg=33 ctermfg=None
-highlight	DiffDelete		ctermbg=88
-highlight	DiffText		ctermbg=1, ctermfg=15
+highlight	DiffChange		ctermbg=31 ctermfg=None
+highlight	DiffDelete		ctermbg=52 ctermfg=52
+highlight	DiffText		ctermbg=88 ctermfg=15
 highlight	MatchParen		ctermbg=88
 highlight	ColorColumn		ctermbg=235
 highlight	SignColumn		ctermbg=0
