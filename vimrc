@@ -781,6 +781,7 @@ call util#map#v('<s-tab>', '<', '')
 " movement between tabs
 call util#map#ni('<c-h>', ':tabprev<cr>', '')
 call util#map#ni('<c-l>', ':tabnext<cr>', '')
+call util#map#n('bs', ':BufSwitch<cr>', '')
 
 " movement between splits
 call util#map#ni('<c-k>', ':wincmd w<cr>', '')	" up
