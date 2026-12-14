@@ -31,11 +31,11 @@ exe "syntax include @asmCode " . s:asm_path
 
 syntax sync ccomment cComment minlines=50
 
-syntax cluster	cAll				contains=cKeyword,cBlock,cString,cComment,cUserLabel,asmBlock,cPreProc,cPreProcBlock,cPreProcIf0
+syntax cluster	cAll				contains=cKeyword,cBlock,cString,cComment,cUserLabel,asmBlock,cPreProc,cPreProcBlock,cPreProcIf0,cGotoRet
 
 " keywords
 syntax keyword	cKeyword			static register auto extern const inline restrict volatile __volatile__
-syntax keyword	cKeyword			goto goto_errno goto_err break return return_errno continue case default if else switch while for do
+syntax keyword	cKeyword			goto break return continue case default if else switch while for do
 syntax keyword	cKeyword			sizeof typeof attribute __attribute__ 
 syntax keyword	cKeyword			true false 
 syntax keyword	cKeyword			struct union enum typedef
@@ -79,6 +79,9 @@ syntax match	asmArgRefName		"\[[a-zA-Z0-9_]*\]" contained
 syntax match	asmArgString		'"\([ib]\|=m\|[+=]\?r\d*\|cr\d*\|memory\|cc\|[a-z]\)"' contained
 syntax match	asmArgValue			"([^)]*)" contained contains=cKeyword
 
+" goto_ macros
+syntax match	cGotoRet			display "\(goto\|return\)_[a-zA-Z0-9_]\+"
+
 " colors
 hi def link cComment				mgreen
 hi def link cCommentHeading			mgreenHeading
@@ -91,3 +94,4 @@ hi def link cTodo					Todo
 hi def link asmArgString			mpurple
 hi def link asmArgRef				mlblue
 hi def link asmArgRefName			mlblue
+hi def link cGotoRet				cKeyword
