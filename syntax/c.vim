@@ -58,7 +58,7 @@ syntax region	cComment			matchgroup=cComment start="/\*" end="\*/" contains=cTod
 syntax match	cUserLabel			display "^\zs[^ \/\t\:\"\']\+\s*\:\ze[^\:]*$"
 
 " preprocessor
-syntax region	cPreProc			display matchgroup=cPreProc start="^\s*\(%:\|#\)\s*include" end="$" end="//"me=s-1 transparent contains=None,cPreProc,cComment
+syntax region	cPreProc			matchgroup=cPreProc start="^\s*\(%:\|#\)\s*include" end="$" end="//"me=s-1 transparent contains=None,cPreProc,cComment
 syntax region	cPreProc			start="^\s*\(%:\|#\)\s*\(define\|undef\)\>"	skip="\\$" end="$" end="//"me=s-1 keepend fold contains=cComment
 syntax region	cPreProc			start="^\s*\(%:\|#\)\s*\(pragma\|line\|warning\|warn\|error\)" skip="\\$" end="$" keepend
 syntax match	cPreProc			"^\s*\(%:\|#\)\s*\(if\s\+\|ifdef\s\+\|ifndef\s\+\)" contains=cComment
