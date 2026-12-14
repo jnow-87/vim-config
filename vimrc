@@ -286,6 +286,7 @@ colorscheme default
 
 highlight	mdefit			cterm=italic
 highlight	mred			ctermfg=124
+highlight	mdred			ctermfg=88
 highlight	mlblue			ctermfg=6
 highlight	mblue			ctermfg=27
 highlight	mdblue			ctermfg=26
@@ -295,6 +296,7 @@ highlight	mgreen			ctermfg=22
 highlight	mgreenHeading	ctermfg=29
 highlight	morange			ctermfg=202
 highlight	mpurple			ctermfg=56
+highlight	mlpurple		ctermfg=89
 highlight	Error			ctermfg=255 ctermbg=88
 highlight	ErrorMsg		ctermfg=255 ctermbg=88
 highlight	Comment			ctermfg=27
@@ -375,7 +377,7 @@ let g:becomplete_language_servers = [
 \	{
 \		"command": [ "dtsls" ],
 \		"filetypes": [ "dts" ],
-\		"trigger": [],
+\		"trigger": [ "." ],
 \		"timeout-ms": "1000"
 \	},
 \ ]
